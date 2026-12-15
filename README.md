@@ -1,6 +1,6 @@
 # Production AI in Banking
 
-*A Field Guide for Technology Leaders*, by Tiru Naidu.
+*Taking AI from Pilot to Production in a Regulated Bank*, by Tiru Naidu.
 
 One Markdown file per chapter. Diagrams are Mermaid, which GitHub renders in place.
 
