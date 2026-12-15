@@ -60,9 +60,9 @@ Regulatory sections are orientation, not legal advice. Each rule carries the dat
 | `book/073-acronyms-and-abbreviations.md` | Acronyms and abbreviations. |
 | `SOURCES.md` | Every source, with the date it was checked. |
 
-## Provenance and drafting
-
-The structure of this book (a running reference platform, a fixed chapter template and explicit leadership decisions) follows the format of Sanjoy Kumar Malik's [*Solving Production AI Challenges*](https://github.com/sanjoykumarmalik/solving-production-ai-challenges). All banking content here is new, and this repository is independent of that work and not affiliated with or endorsed by its author. The book was drafted with the assistance of Claude, an AI model made by Anthropic.
+## How this book was made
+**Input and direction: Tir Naidu.** Tiru chose the subject, set the scope and audience, and supplied the banking context and leadership judgment the book is built on. He reviewed the drafts and is responsible for the published text.
+**Prepared by: Claude.** Claude, an AI model made by Anthropic, researched the sources and drafted the chapters, tables and code, then revised them to Tiru's direction.
 
 ## Disclaimer
 
