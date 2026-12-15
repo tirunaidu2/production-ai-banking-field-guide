@@ -60,10 +60,6 @@ Regulatory sections are orientation, not legal advice. Each rule carries the dat
 | `book/073-acronyms-and-abbreviations.md` | Acronyms and abbreviations. |
 | `SOURCES.md` | Every source, with the date it was checked. |
 
-## Provenance and drafting
-
-The structure of this book (a running reference platform, a fixed chapter template and explicit leadership decisions) follows the format of Sanjoy Kumar Malik's [*Solving Production AI Challenges*](https://github.com/sanjoykumarmalik/solving-production-ai-challenges). All banking content here is new, and this repository is independent of that work and not affiliated with or endorsed by its author. The book was drafted with the assistance of Claude, an AI model made by Anthropic.
-
 ## Disclaimer
 
 Everything here (text, code, policy examples, tables and figures) is provided "as is", without warranty of any kind. Workload figures, capacities, costs and rates are illustrative assumptions, not benchmarks or prices. The author accepts no liability for any loss arising from use of or reliance on it. Review and test anything before you use it in systems you own or are authorized to change. See the [copyright and notices](book/000a-title-and-copyright.md#copyright-and-notices) page.
